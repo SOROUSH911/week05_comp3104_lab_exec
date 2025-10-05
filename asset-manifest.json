@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/week05_comp3104_lab_exec/static/css/main.292e1bf0.css",
+    "main.js": "/week05_comp3104_lab_exec/static/js/main.65637af7.js",
+    "static/js/453.af5c1166.chunk.js": "/week05_comp3104_lab_exec/static/js/453.af5c1166.chunk.js",
+    "index.html": "/week05_comp3104_lab_exec/index.html",
+    "main.292e1bf0.css.map": "/week05_comp3104_lab_exec/static/css/main.292e1bf0.css.map",
+    "main.65637af7.js.map": "/week05_comp3104_lab_exec/static/js/main.65637af7.js.map",
+    "453.af5c1166.chunk.js.map": "/week05_comp3104_lab_exec/static/js/453.af5c1166.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.292e1bf0.css",
+    "static/js/main.65637af7.js"
+  ]
+}
