@@ -2,7 +2,7 @@
   "name": "week05_comp3104_lab_exec",
   "version": "1.0.0",
   "main": "index.js",
-  "homepage": "https://yourusername.github.io/week05_comp3104_lab_exec",
+  "homepage": "https://soroush911.github.io/week05_comp3104_lab_exec",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
