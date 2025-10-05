@@ -1,0 +1,9 @@
+{
+  "short_name": "DevOps Lab",
+  "name": "DevOps Lab 05 Student Form",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
